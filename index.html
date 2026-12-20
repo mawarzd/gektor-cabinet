@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка №853933 · Кабинет покупателя</title>
+  <meta name="description" content="Учебный прототип кабинета покупателя: статус заявки, подобранные товары и скачивание счёта.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+
+  <header class="top">
+    <div class="top__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">Г</span>
+        <div>
+          <p class="brand__name">Кабинет покупателя</p>
+          <p class="brand__sub">Торговая компания · учебный прототип</p>
+        </div>
+      </div>
+      <p class="top__note">Реквизиты и счёт вымышленные, оплата не требуется</p>
+    </div>
+  </header>
+
+  <div class="demo" id="demo-bar">
+    <div class="demo__inner">
+      <p class="demo__label">Демонстрация состояний</p>
+      <div class="demo__switch" id="demo-switch" role="tablist" aria-label="Состояния заявки"></div>
+    </div>
+  </div>
+
+  <main id="content" class="page">
+    <p class="load" id="load-state">Загружаем заявку…</p>
+    <div id="app" hidden></div>
+  </main>
+
+  <footer class="foot">
+    <p>Учебный прототип. Все реквизиты, товары и счёт вымышлены и не предназначены для реальных платежей.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
